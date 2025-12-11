@@ -1,4 +1,12 @@
 # AI Call Insights Engine
+
+
+## Workflow
+<img width="4217" height="1877" alt="SpeechAnalyzer" src="https://github.com/user-attachments/assets/0528c546-1d01-4f58-bfc9-47a9c34c753d" />
+
+
+
+
 ## 🚀 Overview
 
 This system helps organizations of all sizes improve customer experience
